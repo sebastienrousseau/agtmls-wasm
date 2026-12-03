@@ -12,7 +12,7 @@ repository = "https://github.com/sebastienrousseau/agtmls-wasm"
 readme = "README.md"
 keywords = ["wasm", "agent", "skills", "security", "audit"]
 categories = ["wasm", "development-tools"]
-authors = ["Sebastien Rousseau <sebastian.rousseau@gmail.com>"]
+authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 
 [lib]
 crate-type = ["cdylib", "rlib"]

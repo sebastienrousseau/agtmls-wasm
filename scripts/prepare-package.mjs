@@ -38,7 +38,7 @@ Object.assign(manifest, {
   homepage: "https://github.com/sebastienrousseau/agtmls-wasm",
   bugs: { url: "https://github.com/sebastienrousseau/agtmls-wasm/issues" },
   keywords: ["agent", "skills", "security", "audit", "wasm", "prompt-injection", "sarif"],
-  author: "Sebastien Rousseau <sebastian.rousseau@gmail.com>",
+  author: "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>",
   sideEffects: ["./snippets/*"],
 });
 manifest.files = [...new Set([...(manifest.files ?? []), "README.md", "LICENSE-APACHE", "LICENSE-MIT"])];
