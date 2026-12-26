@@ -112,6 +112,11 @@ agtmls-spec     rules + conformance corpus, the normative source
 which point this pins a version. A branch dependency would not be
 reproducible, and reproducibility is the claim.
 
+## Implementation plan
+
+Family roadmap, scored audits and cross-repository milestones live in
+[`agtmls/docs/IMPLEMENTATION-PLAN.md`](https://github.com/sebastienrousseau/agtmls/blob/main/docs/IMPLEMENTATION-PLAN.md).
+
 ## Licence
 
 Apache-2.0 OR MIT.
